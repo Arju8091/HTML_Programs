@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <script src="https://kit.fontawesome.com/7c3e2b89c8.js" crossorigin="anonymous"></script>
+</head>
+<style>
+    #parent {
+        margin: 100px;
+        border: 2px solid black;
+        display: flex;
+        flex-direction: row;
+    }
+
+    #A {
+        background-color: antiquewhite;
+        width: 200px;
+        height: 100vh;
+
+    }
+
+    .A1 {
+        display: block;
+        padding: 30px 70px;
+        margin-top: 30px;
+    }
+    #B{
+        background-color: blueviolet;
+    }
+</style>
+
+<body>
+    <div id="parent">
+        <div id="A">
+            <li class="A1"><li><i class="fa-solid fa-house"></i> </li>Dashboard</li>
+            <li class="A1"><i class="fa-solid fa-list-check"></i> Tasks</li>
+            <li class="A1"><i class="fa-solid fa-calendar-days"></i> Calender</li>
+            <li class="A1"><i class="fa-solid fa-gear"></i> Settings</li>
+        </div>
+        <div id="B">
+            <div style="display: flex;justify-content: right;">
+                <h2>Project Dashboard</h2>
+                <input type="search" placeholder="Search" height="10px " width="30px" >
+            </div>
+        <div>
+            <li class="B1">All</li>
+            <li class="B1">Ongoing</li>
+            <li class="B1">Completed</li>
+            <li class="B1">Sort by</li>
+
+        </div>
+
+            </div>
+        </div>
+        <div class="B">
+
+
+        </div>
+    </div>
+</body>
+
+</html>

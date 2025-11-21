@@ -1,0 +1,59 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Figure</title>
+  <style>
+    .figure-container {
+      position: relative;
+      width: 180px;
+      height: 230px;
+      margin: 50px auto;
+      background: #f9f9f9;
+    }
+    .head {
+      position: absolute;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 85px;
+      background: #eddcbc; /* light skin tone */
+      border-radius: 50%;
+      /* Intentionally NO face details */
+    }
+    .body {
+      position: absolute;
+      top: 100px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 70px;
+      height: 90px;
+      background: #e253b5; /* pink/magenta */
+      border-radius: 18px;
+    }
+    .arm {
+      position: absolute;
+      top: 125px;
+      width: 34px;
+      height: 34px;
+      background: #eddcbc;
+      border-radius: 50%;
+    }
+    .left-arm {
+      left: 14px;
+    }
+    .right-arm {
+      right: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="figure-container">
+    <div class="head"></div>
+    <div class="body"></div>
+    <div class="arm left-arm"></div>
+    <div class="arm right-arm"></div>
+  </div>
+</body>
+</html>
